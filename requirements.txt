@@ -1,0 +1,10 @@
+chromadb
+openai
+pandas
+numpy
+python-dotenv
+rich
+typing-extensions
+fastapi
+uvicorn
+pydantic
